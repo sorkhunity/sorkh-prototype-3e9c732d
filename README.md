@@ -1,2 +1,8 @@
-# sorkh-prototype-3e9c732d
-پلتفرم آموزش هوشمند زبان انگلیسی برای نوجوانان با کمک هوش — built with Sorkh.app
+# پلتفرم آموزش هوشمند زبان انگلیسی برای نوجوانان با کمک هوش
+
+Built with Sorkh.app Make.
+
+```
+npm install
+npm run dev
+```
