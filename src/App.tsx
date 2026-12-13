@@ -1312,16 +1312,55 @@ export default function App() {
       </main>
 
       {/* Footer */}
-      <footer className="bg-white border-t border-slate-200 py-8 mt-12 text-center text-xs text-slate-500">
-        <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <div className="flex items-center gap-2">
-            <span className="font-black text-[#3F51B5] text-base">T.key</span>
-            <span>© تمامی حقوق محفوظ است. پلتفرم هوش مصنوعی یادگیری زبان نوجوانان.</span>
+      <footer className="bg-[#3F51B5] text-white py-12 mt-16 shadow-inner">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8 pb-8 border-b border-[#7986CB]/40">
+            <div className="space-y-3">
+              <div className="flex items-center gap-2">
+                <div className="w-9 h-9 rounded-xl bg-white text-[#3F51B5] flex items-center font-black text-xl shadow-md">T</div>
+                <span className="font-black text-xl text-white">T.key (تی‌کی)</span>
+              </div>
+              <p className="text-sm text-white/80 leading-relaxed">
+                پلتفرم هوشمند یادگیری زبان انگلیسی از طریق انیمیشن و مکالمه طبیعی برای نوجوانان با تکنولوژی EUD.
+              </p>
+            </div>
+            <div>
+              <h4 className="font-bold text-white mb-3 text-sm">دسترسی سریع</h4>
+              <ul className="space-y-2 text-sm text-white/80">
+                <li><button onClick={() => setCurrentTab('catalog')} className="hover:text-white transition-colors">دوره‌های آموزشی</button></li>
+                <li><button onClick={() => setCurrentTab('chat')} className="hover:text-white transition-colors">چت‌بات مکالمه هوشمند</button></li>
+                <li><button onClick={() => setCurrentTab('leitner')} className="hover:text-white transition-colors">جعبه لایتنر هوشمند</button></li>
+                <li><button onClick={() => setCurrentTab('pricing')} className="hover:text-white transition-colors">پلن‌های اشتراک</button></li>
+              </ul>
+            </div>
+            <div>
+              <h4 className="font-bold text-white mb-3 text-sm">پشتیبانی و راهنمایی</h4>
+              <ul className="space-y-2 text-sm text-white/80">
+                <li><span className="hover:text-white transition-colors cursor-pointer">سوالات متداول والدین</span></li>
+                <li><span className="hover:text-white transition-colors cursor-pointer">راهنمای سیستم لایتنر</span></li>
+                <li><span className="hover:text-white transition-colors cursor-pointer">قوانین حریم خصوصی</span></li>
+                <li><span className="hover:text-white transition-colors cursor-pointer">تماس با پشتیبانی</span></li>
+              </ul>
+            </div>
+            <div>
+              <h4 className="font-bold text-white mb-3 text-sm">نمادها و اعتماد</h4>
+              <p className="text-xs text-white/80 leading-relaxed mb-3">
+                دارای مجوز رسمی از مرکز توسعه فناوری‌های آموزشی و همراهی مربیان برتر زبان.
+              </p>
+              <div className="inline-block px-3 py-1.5 bg-white/10 rounded-lg text-xs font-medium text-white border border-white/20">
+                ⭐ امتیاز ۴.۹ از ۵ در رضایت والدین
+              </div>
+            </div>
           </div>
-          <div className="flex gap-6">
-            <button onClick={() => setCurrentTab('catalog')} className="hover:text-[#3F51B5]">کاتالوگ دوره‌ها</button>
-            <button onClick={() => setCurrentTab('pricing')} className="hover:text-[#3F51B5]">اشتراک‌ها</button>
-            <button onClick={() => setCurrentTab('chat')} className="hover:text-[#3F51B5]">چت‌بات هوشمند</button>
+          <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/75">
+            <p>© تمامی حقوق برای پلتفرم T.key محفوظ است. طراحی شده برای یادگیری مدرن.</p>
+            <div className="flex items-center gap-4">
+              <span className="hover:text-white cursor-pointer">حریم خصوصی</span>
+              <span>•</span>
+              <span className="hover:text-white cursor-pointer">شرایط استفاده</span>
+              <span>•</span>
+              <span className="hover:text-white cursor-pointer">ارتباط با ما</span>
+            </div>
           </div>
         </div>
       </footer>
